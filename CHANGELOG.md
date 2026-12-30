@@ -2,6 +2,17 @@
 
 Changelog of rimfrost-framework-erbjudande-topic-adapter.
 
+## 0.1.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([eef03](https://github.com/Forsakringskassan/rimfrost-framework-erbjudande-topic-adapter/commit/eef03b46c03cac9) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([ce53e](https://github.com/Forsakringskassan/rimfrost-framework-erbjudande-topic-adapter/commit/ce53ea0eefc8802) renovate[bot])  
+## rimfrost-1_3 (2026-11-12)
+
 ## 0.0.4 (2026-11-12)
 
 ### Bug Fixes
